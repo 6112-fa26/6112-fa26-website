@@ -80,7 +80,9 @@ Your virtual machine (compiler and interpreter) must also provide a `-O all` fla
 
 ### Code
 
-Submit your code and tests through Gradescope using GitHub. The Phase 5 submission links will be added here.
+> The link to submit your Phase 5 final code is [here](https://www.gradescope.com/courses/1378085/assignments/9128486). Please submit together as a team (one submission per team)!
+
+Submit your code and tests through Gradescope using GitHub.
 
 1. Push your code to your team's repository in `6112-fa26`.
 2. We recommend creating a separate branch for submission (like `phase5-submission`)
@@ -95,6 +97,8 @@ We'll review your code on GitHub and may reduce your grade if we find suspicious
 Make sure the `./build.sh` and `./run.sh` scripts are located at the **root** of your repository, otherwise the autograder will fail.
 
 ### Report
+
+> The link to submit your Phase 5 report is [here](https://www.gradescope.com/courses/1378085/assignments/9128490). Please submit together as a team (one submission per team)!
 
 The report for this phase is extremely important. Although it explicitly accounts for only 20% of the grade, it will also be used to determine your score for the implementation aspect of the project (50%).
 
